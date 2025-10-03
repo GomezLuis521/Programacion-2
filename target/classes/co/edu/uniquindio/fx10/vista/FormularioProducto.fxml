@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox spacing="20" styleClass="root-container" stylesheets="@styles.css" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.fx10.controlador.FormularioProductoController">
+
+    <padding>
+        <Insets bottom="30" left="30" right="30" top="30" />
+    </padding>
+
+    <!-- Encabezado -->
+    <Label styleClass="titulo-label" text="Creat New Product">
+        <font>
+            <Font name="System Bold" size="28" />
+        </font>
+    </Label>
+
+    <!-- Formulario -->
+    <VBox spacing="15" styleClass="form-container">
+        <padding>
+            <Insets bottom="30" left="30" right="30" top="30" />
+        </padding>
+
+        <GridPane hgap="15" vgap="20">
+            <!-- Código -->
+            <Label prefHeight="28.0" prefWidth="64.0" styleClass="form-label" text="Code:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="txtCodigo" promptText="Ingrese el código del producto" styleClass="form-input" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+            <!-- Nombre -->
+            <Label styleClass="form-label" text="Name:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtNombre" promptText="Ingrese el nombre del producto" styleClass="form-input" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+            <!-- Descripción -->
+            <Label styleClass="form-label" text="Description:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="txtDescripcion" promptText="Ingrese la descripción del producto" styleClass="form-input" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+            <!-- Precio -->
+            <Label styleClass="form-label" text="Price:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <TextField fx:id="txtPrecio" promptText="Ingrese el precio" styleClass="form-input" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+            <!-- Stock -->
+            <Label styleClass="form-label" text="Stock:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+            <TextField fx:id="txtStock" promptText="Ingrese la cantidad en stock" styleClass="form-input" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+            <columnConstraints>
+                <ColumnConstraints minWidth="120" prefWidth="120" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="300" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+            </rowConstraints>
+        </GridPane>
+
+        <!-- Botones -->
+        <HBox alignment="CENTER_RIGHT" spacing="15">
+            <VBox.margin>
+                <Insets top="20" />
+            </VBox.margin>
+            <Button fx:id="btnCancelar" onAction="#onCancelar" styleClass="btn-cancelar" text="Cancel" />
+            <Button fx:id="btnGuardar" onAction="#onGuardarProducto" styleClass="btn-guardar" text="Save Product">
+                <font>
+                    <Font name="System Bold" size="14" />
+                </font>
+            </Button>
+        </HBox>
+    </VBox>
+
+</VBox>
